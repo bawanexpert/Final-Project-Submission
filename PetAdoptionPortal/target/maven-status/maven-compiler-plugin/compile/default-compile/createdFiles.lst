@@ -1,0 +1,17 @@
+controller\DashboardServlet.class
+controller\PetCreateServlet.class
+controller\LoginServlet.class
+controller\PetUpdateServlet.class
+controller\PetDeleteServlet.class
+model\TestConnection.class
+com\mycompany\petadoptionportal\resources\JakartaEE8Resource.class
+controller\PetDetailsServlet.class
+model\DBConnection.class
+controller\LogoutServlet.class
+model\PetDAO.class
+controller\PetListServlet.class
+model\Pet.class
+com\mycompany\petadoptionportal\JakartaRestConfiguration.class
+controller\RegisterServlet.class
+model\User.class
+model\UserDAO.class
